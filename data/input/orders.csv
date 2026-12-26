@@ -1,0 +1,5 @@
+order_id,customer_name,region,amount,status
+ord-001,"  alice   smith  ", north ,125.5,completed
+ORD-002,bob jones,south,75.25,Pending
+ord-003,charlie brown,east,not-a-number,completed
+ORD-004,diana prince,west,-20.00,cancelled
